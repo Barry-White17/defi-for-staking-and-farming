@@ -1,5 +1,7 @@
 # Sample Hardhat Project: DeFi for Staking and Farming
 
+A full-stack build for staking and farming tokens
+
 # Link to vercel deployed frontend
 https://defi-for-staking-and-farming.vercel.app
 
